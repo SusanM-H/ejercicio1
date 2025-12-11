@@ -1,0 +1,15 @@
+<!-- views/index.ejs -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tu Animal Favorito</title>
+</head>
+<body>
+    <h1>¿Cuál es tu animal favorito?</h1>
+    <form action="/submit-animal-favorito" method="POST">
+        <label for="animal_favorito">Nombre de tu animal favorito:</label>
+        <input type="text" id="animal_favorito" name="animal_favorito" autocomplete="off" required>
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>
